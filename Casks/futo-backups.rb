@@ -1,6 +1,6 @@
 cask "futo-backups" do
-  version "1.26.0"
-  sha256 "266cba4763c75a8673771dc46407e6f62eb50ecc0d20f17a10a99341ec0ecf6b"
+  version "1.27.0"
+  sha256 "0165ed3eaa029e46ec52d9007934b8eef8509434b20b953c4b40c0cda89712d6"
 
   url "https://github.com/futo-org/backups/releases/download/macos-v#{version}/FUTO-Backups-#{version}.zip"
   name "FUTO Backups"
