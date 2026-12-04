@@ -1,6 +1,6 @@
 cask "futo-backups" do
-  version "1.33.0"
-  sha256 "24a972a435bfde8951173ce8083d0fcd6a142b49386e3a26503c9025a73b3161"
+  version "1.34.0"
+  sha256 "5a459f4cb85a649512a265447ba6c8dc2607322cc6c62abfd7c1d5c0db8f34a2"
 
   url "https://github.com/futo-org/backups/releases/download/macos-v#{version}/FUTO-Backups-#{version}.zip"
   name "FUTO Backups"
@@ -30,7 +30,7 @@ cask "futo-backups" do
   ]
 
   caveats <<~EOS
-    #{token} is alpha software.
+    #{token} is beta software.
 
     Uninstalling, even with --zap, leaves its sign-in and recovery key in the login
     keychain under "org.futo.backups.mac". To remove them, use Settings > Unlink This Mac
